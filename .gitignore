@@ -1,0 +1,22 @@
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Android related
+**/android/app/src/main/obj/
+**/android/app/src/main/gen/
+**/.gradle/
+
+# IDE/Editor related
+.idea/
+.vscode/
+
+# Ignore backend venv
+backend-python/venv/
+backend-python/__pycache__/
